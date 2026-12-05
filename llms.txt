@@ -1,0 +1,29 @@
+# 人也工作室 To Amorphous
+
+> 人也工作室 To Amorphous 是台灣的保養與香氛品牌，主張純粹、精簡、高效、科學的保養。好好保養系列依卸妝、洗臉、精華、去角質、安瓿、全效霜、防曬、護手霜的步驟設計，每支產品標示主要成分與濃度，全系列台灣製造。
+
+本網站（toamorphous.com）是品牌與好好保養系列的介紹頁。商品購買、會員與成分科普文章在官方商城 https://shop.toamorphous.com/ 。
+
+## 品牌網站
+- [好好保養系列](https://toamorphous.com/): 依保養步驟介紹 8 支保養品的用法、成分濃度與適用膚質
+- [奈米二氧化鈦與氧化鋅會被吸收嗎](https://toamorphous.com/physical-sunscreen-safety.html): 依人體同位素追蹤研究與歐盟 SCCS 評估，整理物理防曬奈米粒子的經皮吸收與使用途徑
+
+## 好好保養系列
+- [好好卸妝 卸妝油](https://shop.toamorphous.com/product/cleansing-oil/): 油劑卸妝，卸除臉部彩妝與防曬，150ml，一般膚質
+- [好好洗臉² 胺基酸潔顏慕斯](https://shop.toamorphous.com/product/facial-wash/): 胺基酸系慕斯潔顏，200g，一般膚質含敏感肌
+- [好好保養精華](https://shop.toamorphous.com/product/treatment-serum/): 10% 菸鹼醯胺、2% Argireline® Amplified、2% SK-INFLUX® V 神經醯胺、2% CM-Glucan P，30g，日常基礎保養
+- [好好去角質精華](https://shop.toamorphous.com/product/exfoliating-serum/): 10% 杏仁酸、10% 葡萄糖酸內酯、10% 杜鵑花酸，20g，晚間使用，請先建立耐受
+- [好好加強² 胜肽安瓿](https://shop.toamorphous.com/product/peptide-ampoule/): 50% Leuphasyl®、20% Argireline® Amplified、20% Algaktiv® RetinART，10g，混入精華或乳霜使用
+- [好好緻嫩全效霜](https://shop.toamorphous.com/product/repair-cream/): 輕乳霜質地的全效型保養，50ml，混合偏乾肌
+- [好好防曬 全物理防曬乳 SPF50+/PA++++](https://shop.toamorphous.com/product/sunscreen/): 二氧化鈦與氧化鋅全物理防曬，50ml
+- [好好護手 神經醯胺護手霜](https://shop.toamorphous.com/product/hand-cream/): 以神經醯胺為主要成分，適合手部乾燥、屏障脆弱
+
+## 官方商城
+- [商城首頁](https://shop.toamorphous.com/)
+- [好好知識（成分科普）](https://shop.toamorphous.com/journal/)
+- [常見問題](https://shop.toamorphous.com/faq/)
+- [商城 llms.txt](https://shop.toamorphous.com/llms.txt): 商城完整的商品、組合與文章清單
+
+## 聯絡
+- Instagram：https://www.instagram.com/to_amorphous/
+- Email：service@toamorphous.com
