@@ -146,7 +146,7 @@
   }
   .stepnav__list{
     display:flex; gap:4px; overflow-x:auto; padding:10px 16px; -webkit-overflow-scrolling:touch;
-    scrollbar-width:none; max-width:var(--maxw); margin:0 auto;
+    scrollbar-width:none; max-width:max(var(--maxw), 920px); margin:0 auto;
   }
   .stepnav__list::-webkit-scrollbar{ display:none; }
   .stepnav__link{
@@ -608,14 +608,14 @@
 
 <nav class="stepnav" aria-label="保養步驟導覽">
   <ul class="stepnav__list">
-    <li><a class="stepnav__link" data-step="step-01" href="#step-01">01 卸妝</a></li>
-    <li><a class="stepnav__link" data-step="step-02" href="#step-02">02 洗臉</a></li>
-    <li><a class="stepnav__link" data-step="step-03" href="#step-03">03 精華</a></li>
-    <li><a class="stepnav__link" data-step="step-04" href="#step-04">04 去角質</a></li>
-    <li><a class="stepnav__link" data-step="step-05" href="#step-05">05 安瓿</a></li>
-    <li><a class="stepnav__link" data-step="step-06" href="#step-06">06 全效霜</a></li>
-    <li><a class="stepnav__link" data-step="step-07" href="#step-07">07 防曬</a></li>
-    <li><a class="stepnav__link" data-step="step-08" href="#step-08">08 護手霜</a></li>
+    <li><a class="stepnav__link" data-step="step-01" href="#step-01">01 好好卸妝</a></li>
+    <li><a class="stepnav__link" data-step="step-02" href="#step-02">02 好好洗臉</a></li>
+    <li><a class="stepnav__link" data-step="step-03" href="#step-03">03 好好保養</a></li>
+    <li><a class="stepnav__link" data-step="step-04" href="#step-04">04 好好去角質</a></li>
+    <li><a class="stepnav__link" data-step="step-05" href="#step-05">05 好好加強</a></li>
+    <li><a class="stepnav__link" data-step="step-06" href="#step-06">06 好好緻嫩</a></li>
+    <li><a class="stepnav__link" data-step="step-07" href="#step-07">07 好好防曬</a></li>
+    <li><a class="stepnav__link" data-step="step-08" href="#step-08">08 好好護手</a></li>
   </ul>
 </nav>
 
